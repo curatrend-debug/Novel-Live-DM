@@ -3,6 +3,8 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Release: v1.0.3](https://img.shields.io/badge/Release-v1.0.3-brightgreen.svg)
 ![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)
+![GitHub Stars](https://img.shields.io/github/stars/qinyingfafa/Novel-Live-DM)
+![GitHub Downloads](https://img.shields.io/github/downloads/qinyingfafa/Novel-Live-DM/total)
 
 从你想改变的那一刻开始读。默认**全球语种自动识别**与**第一人称强代入人物口吻**——可以当高高在上的总编剧改写意难平、补完烂尾与番外，也可以亲身走进浓雾与规则怪谈，当一个还不知道谜底的破局者。
 
@@ -21,7 +23,12 @@
 ## 开始使用（双发行包，国内外全平台通吃）
 
 - **支持 Agent Skills 的客户端（Claude Code / Cursor / Codex 等）**：在 [Releases](https://github.com/qinyingfafa/Novel-Live-DM/releases) 下载 `Novel-Live-DM_v1.0.3.zip` 导入并启用，或将完整 `novel-live-dm/` 放入技能目录（确认可见 `novel-live-dm/SKILL.md`，外面不要再套版本目录）。
-- **普通网页 / 手机 App 对话框（ChatGPT / Gemini / DeepSeek / 豆包等）**：在 [Releases](https://github.com/qinyingfafa/Novel-Live-DM/releases) 下载 **`Novel-Live-DM_v1.0.3_网页开玩文本.zip`**，解压后按想玩的题材挑对应那 **1 份 `.txt`**，直接发给 AI 即可秒开游玩，完全无需懂任何配置。
+- **普通网页 / 手机 App 对话框（ChatGPT / Gemini / DeepSeek / 豆包 / Kimi 等）**：
+  - **免下载 1 秒直读开玩（推荐国内手机/网页用户）**：
+    - 国内免翻墙首选镜像直链：`https://cdn.jsdelivr.net/gh/qinyingfafa/Novel-Live-DM@main/docs/play.txt`（备用：`https://fastly.jsdelivr.net/gh/qinyingfafa/Novel-Live-DM@main/docs/play.txt`）
+    - GitHub Pages 直读链：`https://qinyingfafa.github.io/Novel-Live-DM/play.txt`（也可访问直读首页 `https://qinyingfafa.github.io/Novel-Live-DM/` 获取 7 大题材独立直读链接 `genres/00.txt`～`06.txt`）
+    - **重要提示**：请勿直接把 `github.com` 仓库首页发给豆包（会被 `robots.txt` 拦截），直接发送上面任意一条 `play.txt` 直链并说“帮我读取这个链接里的小说互动规则开始玩”即可 1 秒开局。
+  - **离线单文件 TXT 玩法**：在 [Releases](https://github.com/qinyingfafa/Novel-Live-DM/releases) 下载 **`Novel-Live-DM_v1.0.3_网页开玩文本.zip`**，解压后按想玩的题材挑对应那 **1 份 `.txt`**，直接发给 AI 即可秒开游玩，完全无需懂任何配置。
 - **升级更新必看（防干扰）**：每次安装新版本后，**请务必删除或停用旧版本技能包 / 旧版网页 TXT**，只保留最新一份，防止新旧规则冲突影响体验。
 - **小说来源**：可贴 1～3 章片段，或上传自己可合法使用的文件并指定起止章；仅报书名时会先核对公开设定；一句话原创脑洞也能直接开局。没有图像工具也能纯文字畅玩。
 
