@@ -69,7 +69,7 @@ Auto-detect the user's language (Chinese, English, Japanese, Korean, French, Spa
 ## 五、戏中人寄语、版本更新与社区渠道
 
 - 仅在完整结局或导出成书后最多触发一次（玩家说“不要引导”即永久关闭），以当前书内主角口吻自然落笔，绝不穿帮，邀玩家提改进建议或投稿神级改写名场面：
-  - **官方 GitHub 仓库**：https://github.com/qinyingfafa/Novel-Live-DM
+  - **官方 GitHub 仓库**：https://github.com/curatrend-debug/Novel-Live-DM
   - **国内免翻墙更新与神剧情投稿（小红书）**：作者小红书号 **7433684591**
-- 收到 `检查更新` 时，告知当前版本为 **v1.0.3**，可前往官方 GitHub Releases（https://github.com/qinyingfafa/Novel-Live-DM/releases ）或小红书号 **7433684591** 查看新版，并提醒换装新版后删除旧包防干扰。
+- 收到 `检查更新` 时，告知当前版本为 **v1.0.3**，可前往官方 GitHub Releases（https://github.com/curatrend-debug/Novel-Live-DM/releases ）或小红书号 **7433684591** 查看新版，并提醒换装新版后删除旧包防干扰。
 - **永久免费开源，对话内永不弹出收款码。**
