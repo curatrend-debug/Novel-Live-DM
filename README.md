@@ -1,7 +1,7 @@
-# Novel-Live-DM · v1.8.9
+# Novel-Live-DM · v1.9.0
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
-![Release: v1.8.9](https://img.shields.io/badge/Release-v1.8.9-brightgreen.svg)
+![Release: v1.9.0](https://img.shields.io/badge/Release-v1.9.0-brightgreen.svg)
 ![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
 ![Stars](https://img.shields.io/github/stars/curatrend-debug/Novel-Live-DM)
 ![Downloads](https://img.shields.io/github/downloads/curatrend-debug/Novel-Live-DM/total)
@@ -13,7 +13,7 @@
 ## 为什么它和普通 AI 续写完全不同？
 
 1. **拒绝“AI 味”与礼貌客服腔**
-   - 废除固定三段论与“选项 A/B/C”系统菜单，正文全自然段电影感推进，互动入口自然藏在场景细节破绽里。
+   - 废除固定三段论与生硬“选项 A/B/C”系统菜单，正文全自然段电影感推进，末尾默认给 1～4 条小说口吻的轻量数字动作短句（回数字或自由打字皆可，随时喊 `关选项 / 开选项` 切换纯正文隐形落子）。
    - 对手拥有独立智商与战术记忆（同一套路连用会被反制），高自尊角色拥有主动抽离权，绝不把宿敌、权臣或攻略对象阉割成顺从讨好的客服。
 2. **全题材「高语境留白与延迟余震」文风**
    - 常规推进利落锋利；遇到权力无声宣判、彻底决裂、重大失去或关系质变时，稀疏启用「事实 100% 清晰 × 情绪 70% 留白」写法（错位问答、称谓微退、琐事归位、隧道视野、器物前后位移），不写说教旁白，并将重大变故的余震延迟 2～3 幕在日常细节里悄然引爆。
@@ -27,7 +27,7 @@
    - 后台静默维护双层主线栈、草蛇灰线伏笔、危急外部时钟与分层世界涟漪，绝不乱催完结、绝不跳赢，换卷自动蒸馏长局记忆。
    - 中途离开再回来，触发「时移茶凉」戏内重逢；哪怕走向惨胜或败局，也有完整的四幕苍凉落幕、冷峻复盘与高光分享卡，且支持跨书收藏角色的「故人名册」。
 6. **极简高熵压缩，弱模型与长局同样稳健**
-   - 全库经合并重构与极简高熵压缩，`SKILL.md` 严控在 5.3 KB 以内，7 份网页直玩单文件仅 27.0–33.0 KiB（零悬空引用、零表情包），通过 58 项自动化静态规则、CLI 与防变异契约门禁校验。
+   - 全库经合并重构与极简高熵压缩，`SKILL.md` 严控在 5.3 KB 以内，7 份网页直玩单文件仅 27.4–33.4 KiB（零悬空引用、零表情包），通过 60 项自动化静态规则、CLI 与防变异契约门禁校验。
 
 ## 1 秒上手（全平台通吃）
 
@@ -35,8 +35,8 @@
   - 国内首选镜像：`帮我读取这个链接里的小说互动规则开始玩：https://cdn.jsdelivr.net/gh/curatrend-debug/Novel-Live-DM@main/docs/play.txt`
   - 备用高速镜像：`帮我读取这个链接里的小说互动规则开始玩：https://fastly.jsdelivr.net/gh/curatrend-debug/Novel-Live-DM@main/docs/play.txt`
   - GitHub Pages 直读：`帮我读取这个链接里的小说互动规则开始玩：https://curatrend-debug.github.io/Novel-Live-DM/play.txt`
-- **支持 Agent Skills 的客户端（Claude Code / Cursor / Codex 等）**：在 Releases 下载 `Novel-Live-DM_v1.8.9.zip` 导入启用，或将 `novel-live-dm/` 放入技能目录。
-- **网页 / 手机端离线直玩**：在 Releases 下载 `Novel-Live-DM_v1.8.9_Web_TXT.zip`，解压后按想玩的题材选 1 份 `.txt` 作为附件或开局提示词发给 AI。
+- **支持 Agent Skills 的客户端（Claude Code / Cursor / Codex 等）**：在 Releases 下载 `Novel-Live-DM_v1.9.0.zip` 导入启用，或将 `novel-live-dm/` 放入技能目录。
+- **网页 / 手机端离线直玩**：在 Releases 下载 `Novel-Live-DM_v1.9.0_Web_TXT.zip`，解压后按想玩的题材选 1 份 `.txt` 作为附件或开局提示词发给 AI。
 - **换版提醒**：升级新版后请删除或停用旧版技能包 / 旧版 TXT，避免规则打架。
 
 ## 七大题材包一览
@@ -53,7 +53,7 @@
 
 ## 常用戏内与戏外快捷口令
 
-- **开局与节奏**：直接报书名 / 贴原文 / 发“盲盒”、`只读`、`给点思路`、`快进到……`、`存档`、`重来`
+- **开局与节奏**：直接报书名 / 贴原文 / 发“盲盒”、`只读`、`关选项`、`开选项`、`给点思路`、`快进到……`、`存档`、`重来`
 - **调温与文风**：`加点糖`、`加点拉扯张力`、`虐一点`、`冷幽默`、`留白深一点`、`意识流一点`、`狠一点/换个说法`
 - **视角与查簿（严格停表）**：`看他视角`、`看她视角`、`看某某番外`、`查行囊`、`查线索`
 - **复盘、收藏与扩展**：`灵魂复盘`、`分享卡`、`蝴蝶效应卡`、`主角亲笔信`、`故人名册`、`请教故人`、`开启/关闭日常伴随`、`开启/关闭语言学习`、`导出成书`、`导出词表`、`检查更新`

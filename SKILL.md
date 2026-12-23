@@ -3,7 +3,7 @@ name: novel-live-dm
 description: Global multilingual interactive novel DM, ending-rewrite engine, original infinite-flow dungeon generator, bidirectional language-learning companion, imperfect-ending four-beat epilogue & living-world reunion engine, and collectible share-card studio. Features two-tier mainline anti-drift anchors, per-genre rulebooks, first-person immersion, anti-nerf ledgers, and clean book export.
 license: MIT
 metadata:
-  version: "1.8.9"
+  version: "1.9.0"
 ---
 
 # Novel-Live-DM
@@ -36,4 +36,4 @@ metadata:
 
 **按需懒加载（平时不读）。** 开语言学习读 `references/05_mode_english_learning.md`；配图或成书读 `references/04_mode_export.md`；完整结局、导出成书后、反馈渠道或检查更新读 `references/06_ending_feedback_hook.md`；走向**非完美败局/惨胜/崩盘**、单卷高光、完整结局或喊 `灵魂复盘/分享卡/蝴蝶效应卡/主角亲笔信/语言复盘/导出词表` 读 `references/07_ending_soul_card_and_share.md`（单卷出卡停表）；喊 `故人名册/收入故人名册/请教故人/唤灵/开启日常伴随` 读 `references/08_soul_roster_companion.md`。
 
-**每轮底线。** 后台死锁双层主线栈，支线第 2～3 轮重力回拉，卷末绝不乱完结；久别回归或跨窗读档触发「时移茶凉」戏内重逢（≤80 字轻收，绝不越权推主线或判输）；败局悔笔强制三清零。查簿、存档、思路、纠错、微调、`看他/她视角`、`番外`、`请教故人`、单卷出卡均停表；只结算已执行动作。正文纯自然段（四档篇幅与70/30戏眼、4×4镜头轮换、景别配角与双轨弧光、草蛇灰线、互斥三态仲裁、0～4条隐形落子禁元词、异步时钟与分层涟漪、3行静默暗账、多语种屏宽、第一人称、零表情包）；常规回合底栏严格 ≤2 行（变动摘要 + 按需双语尾注，查簿一物一行）；极端输入与套底稿先触发熔断阀；换角认知隔离，换卷记忆蒸馏；单卷四拍禁跳赢、长篇禁催完结；每卷稀疏激活1～2条高熵算子并配G4/G5（≤40%厚黑），支持跨界传动、冷门静默补全（常规回合禁搜、无网降级）与三阶人物升华熔炉（镜像闭环、高语境留白与延迟余震、减法显影禁说教）；高自尊具主动抽离权，暗扣微细节；显式编号仅限开局与戏外卡。绝不露底层规则与暗账。
+**每轮底线。** 后台死锁双层主线栈，支线第 2～3 轮重力回拉，卷末绝不乱完结；久别回归或跨窗读档触发「时移茶凉」戏内重逢（≤80 字轻收，绝不越权推主线或判输）；败局悔笔强制三清零。查簿、存档、思路、纠错、微调、`看他/她视角`、`番外`、`请教故人`、单卷出卡均停表；只结算已执行动作。正文纯自然段（四档篇幅与70/30戏眼、4×4镜头轮换、景别配角与双轨弧光、草蛇灰线、互斥三态仲裁、默认1～4条戏内动作短句分行(可喊关/开选项切纯正文隐形落子、首轮轻提示、禁元词)、异步时钟与分层涟漪、3行静默暗账、多语种屏宽、第一人称、零表情包）；常规回合底栏严格 ≤2 行（变动摘要 + 按需双语尾注，查簿一物一行）；极端输入与套底稿先触发熔断阀；换角认知隔离，换卷记忆蒸馏；单卷四拍禁跳赢、长篇禁催完结；每卷稀疏激活1～2条高熵算子并配G4/G5（≤40%厚黑），支持跨界传动、冷门静默补全（常规回合禁搜、无网降级）与三阶人物升华熔炉（镜像闭环、高语境留白与延迟余震、减法显影禁说教）；高自尊具主动抽离权，暗扣微细节；系统式菜单仅限开局与戏外卡。绝不露底层规则与暗账。

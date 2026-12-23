@@ -21,10 +21,10 @@ EMOJI_RE = re.compile(
 )
 
 
-class TestV189ReleaseGate(unittest.TestCase):
+class TestV190ReleaseGate(unittest.TestCase):
     def test_skill_md_version_lean_and_routing(self):
         text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-        self.assertIn('version: "1.8.9"', text)
+        self.assertIn('version: "1.9.0"', text)
         self.assertLess(len(text.encode("utf-8")), 6000, "SKILL.md must stay under 6KB")
         for token in ("非完美败局", "时移茶凉", "绝不越权", "双层主线栈", "熔断阀", "认知隔离", "记忆蒸馏"):
             self.assertIn(token, text, f"Missing '{token}' in SKILL.md")
@@ -35,12 +35,12 @@ class TestV189ReleaseGate(unittest.TestCase):
             if mf.name == "CHANGELOG.md":
                 continue
             text = mf.read_text(encoding="utf-8")
-            for stale in ("1.1.0", "1.2.0", "1.2.1", "1.3.0", "1.4.0", "1.5.0", "1.5.1", "1.5.2", "1.6.0", "1.7.0", "1.7.1", "1.8.0", "1.8.1", "1.8.2", "1.8.3", "1.8.4", "1.8.5", "1.8.6", "1.8.7", "1.8.8", "V1.1.0", "V1.2.0", "V1.2.1", "V1.3.0", "V1.4.0", "V1.5.0", "V1.5.1", "V1.5.2", "V1.6.0", "V1.7.0", "V1.7.1", "V1.8.0", "V1.8.1", "V1.8.2", "V1.8.3", "V1.8.4", "V1.8.5", "V1.8.6", "V1.8.7", "V1.8.8"):
+            for stale in ("1.1.0", "1.2.0", "1.2.1", "1.3.0", "1.4.0", "1.5.0", "1.5.1", "1.5.2", "1.6.0", "1.7.0", "1.7.1", "1.8.0", "1.8.1", "1.8.2", "1.8.3", "1.8.4", "1.8.5", "1.8.6", "1.8.7", "1.8.8", "1.8.9", "V1.1.0", "V1.2.0", "V1.2.1", "V1.3.0", "V1.4.0", "V1.5.0", "V1.5.1", "V1.5.2", "V1.6.0", "V1.7.0", "V1.7.1", "V1.8.0", "V1.8.1", "V1.8.2", "V1.8.3", "V1.8.4", "V1.8.5", "V1.8.6", "V1.8.7", "V1.8.8", "V1.8.9"):
                 self.assertNotIn(stale, text, f"Stale version '{stale}' in {mf.relative_to(ROOT)}")
 
     def test_core_rules_v160_complete(self):
         text = (ROOT / "references" / "01_engine_core_rules.md").read_text(encoding="utf-8")
-        self.assertIn("V1.8.9", text)
+        self.assertIn("V1.9.0", text)
         for token in (
             "四类极端输入熔断阀",
             "换角接管",
@@ -70,7 +70,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_ending_v160_dynamic_third_beat_and_postmortem(self):
         text = (ROOT / "references" / "07_ending_soul_card_and_share.md").read_text(encoding="utf-8")
-        self.assertIn("V1.8.9", text)
+        self.assertIn("V1.9.0", text)
         for token in (
             "人走茶凉",
             "器物变冷",
@@ -89,7 +89,7 @@ class TestV189ReleaseGate(unittest.TestCase):
         self.assertEqual(len(genre_files), 7)
         for gf in genre_files:
             text = gf.read_text(encoding="utf-8")
-            self.assertIn("V1.8.9", text, f"{gf.name} missing V1.6.0 header")
+            self.assertIn("V1.9.0", text, f"{gf.name} missing V1.6.0 header")
             self.assertIn("人走茶凉与久别重逢意象", text, f"{gf.name} missing v1.2/v1.3 imagery rule")
             self.assertNotIn("一炷香早已燃尽", text, f"{gf.name} still has hard-clock colliding phrase")
             self.assertNotIn("抬腕看表", text, f"{gf.name} still has hard-clock colliding phrase")
@@ -128,7 +128,7 @@ class TestV189ReleaseGate(unittest.TestCase):
         self.assertIn("现代通信微切片", rom)
         self.assertIn("主动抽离", pal)
         self.assertIn("现代通信微切片", urb)
-        self.assertIn("`1.8.9`", hook)
+        self.assertIn("`1.9.0`", hook)
 
 
     def test_v160_soul_roster_and_ambient_companion(self):
@@ -141,7 +141,7 @@ class TestV189ReleaseGate(unittest.TestCase):
         self.assertIn("08_soul_roster_companion.md", ending)
         self.assertIn("跨书唤灵纯净剥离", export_md)
         for token in (
-            "V1.8.9",
+            "V1.9.0",
             "定长 6 槽",
             "Novel-Live-DM 故人名册",
             "Top-5 活跃席",
@@ -269,7 +269,7 @@ class TestV189ReleaseGate(unittest.TestCase):
         self.assertNotIn("念头", skill)
         for gf in sorted((ROOT / "genres").glob("0[0-6]_*.md")):
             gt = gf.read_text(encoding="utf-8")
-            self.assertIn("V1.8.9", gt, f"{gf.name} missing V1.6.0")
+            self.assertIn("V1.9.0", gt, f"{gf.name} missing V1.6.0")
             self.assertIn("无标签隐形落子示范", gt, f"{gf.name} missing diegetic example")
             self.assertNotIn("短念头", gt, f"{gf.name} leaked 短念头")
             self.assertNotIn("文末心念", gt, f"{gf.name} leaked 文末心念")
@@ -335,7 +335,7 @@ class TestV189ReleaseGate(unittest.TestCase):
         scifi = (ROOT / "genres" / "06_scifi_apocalypse_fanfic.md").read_text(encoding="utf-8")
 
         # P0-2: 05 version & default 1-line vs opt-in 3-card precedence
-        self.assertIn("V1.8.9", lang)
+        self.assertIn("V1.9.0", lang)
         self.assertIn("档位裁决铁律", lang)
         self.assertIn("展开学习卡", lang)
         # P0-4: two-mode bottom bar (no paradox with 一物一行)
@@ -384,12 +384,12 @@ class TestV189ReleaseGate(unittest.TestCase):
             self.assertIn("G4", txt, f"Missing G4 counterweight in {gf.name}")
             self.assertIn("G5", txt, f"Missing G5 counterweight in {gf.name}")
             self.assertIn("≤40%", txt, f"Missing <=40% cynical cap in {gf.name}")
-            self.assertIn("V1.8.9", txt, f"Missing V1.8.0 header in {gf.name}")
+            self.assertIn("V1.9.0", txt, f"Missing V1.8.0 header in {gf.name}")
 
     def test_v180_web_txt_zip_regression_and_zero_dangling_refs(self):
         import re as _re
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         emoji_re = _re.compile(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]")
@@ -403,7 +403,7 @@ class TestV189ReleaseGate(unittest.TestCase):
                 self.assertNotIn(".md", content, f"Dangling .md ref in {name}")
                 self.assertIsNone(emoji_re.search(content), f"Emoji found in {name}")
                 self.assertNotIn("1.7.1", content, f"Stale 1.7.1 in {name}")
-                self.assertIn("v1.8.9", content.lower(), f"Missing v1.8.0 in {name}")
+                self.assertIn("v1.9.0", content.lower(), f"Missing v1.8.0 in {name}")
                 self.assertIn("高熵人性引擎", content, f"Missing high-entropy core in {name}")
                 self.assertIn("G4", content, f"Missing G4 in {name}")
 
@@ -424,7 +424,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v181_web_txt_has_transmission_table_and_no_agent_file_ref(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         with _zf.ZipFile(web_zip, "r") as zf:
@@ -459,7 +459,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v182_web_txt_has_elevation_crucible_and_clean_version(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         with _zf.ZipFile(web_zip, "r") as zf:
@@ -496,7 +496,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v183_web_txt_palace_elevation_and_clean_version(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         with _zf.ZipFile(web_zip, "r") as zf:
@@ -538,7 +538,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v184_web_txt_mystery_upgrade_and_clean_version(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         with _zf.ZipFile(web_zip, "r") as zf:
@@ -580,7 +580,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v185_web_txt_romance_upgrade_and_clean_version(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         with _zf.ZipFile(web_zip, "r") as zf:
@@ -614,7 +614,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v186_web_txt_all_under_34kb_and_clean_version(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         with _zf.ZipFile(web_zip, "r") as zf:
@@ -635,7 +635,7 @@ class TestV189ReleaseGate(unittest.TestCase):
         rom = (ROOT / "genres" / "01_romance_angst.md").read_text(encoding="utf-8")
         self.assertIn("BG/BL/GL", skill)
         self.assertIn("`看他/她视角`", skill)
-        self.assertIn("看他视角 / 看她视角 / 调文风 / 请教故人", core)
+        self.assertIn("看他视角 / 看她视角 / 调文风 / 关或开选项 / 请教故人", core)
         self.assertIn("`看他视角 / 看她视角`（停表，不迁移玩家控制权", core)
         for token in (
             "BG / BL 男男纯爱 / GL 女女百合",
@@ -656,7 +656,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v187_web_txt_bl_gl_and_clean_version(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         with _zf.ZipFile(web_zip, "r") as zf:
@@ -664,7 +664,7 @@ class TestV189ReleaseGate(unittest.TestCase):
             self.assertIn("BL（男男纯爱）与 GL（女女百合）重点适配与去 BG 偏置硬锁", rom_txt)
             self.assertIn("对称自尊博弈", rom_txt)
             self.assertIn("去男凝与反 BG 性别套皮", rom_txt)
-            self.assertIn("看他视角 / 看她视角 / 调文风 / 请教故人", rom_txt)
+            self.assertIn("看他视角 / 看她视角 / 调文风 / 关或开选项 / 请教故人", rom_txt)
             self.assertIn("网页直玩冷触发与零幻觉交付", rom_txt)
             for name in sorted(zf.namelist()):
                 if not name.endswith(".txt"):
@@ -698,7 +698,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v188_web_txt_high_context_and_clean_version(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         if not web_zip.exists():
             self.skipTest("Web TXT ZIP not adjacent during isolated repo run")
         with _zf.ZipFile(web_zip, "r") as zf:
@@ -740,7 +740,7 @@ class TestV189ReleaseGate(unittest.TestCase):
 
     def test_v189_web_txt_anti_mutation_manifest_and_honest_persistence(self):
         import zipfile as _zf
-        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.8.9_Web_TXT.zip"
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
         self.assertTrue(web_zip.exists(), f"Web TXT ZIP must exist for release gate: {web_zip}")
         required_footer_cmds = (
             "盲盒", "只读", "暂停", "存档", "带暗档", "重来", "查行囊", "查线索",
@@ -765,6 +765,42 @@ class TestV189ReleaseGate(unittest.TestCase):
                 self.assertIn("绝不谎报永久保存", footer, f"Missing honest persistence guard in {name}")
                 for cmd in required_footer_cmds:
                     self.assertIn(cmd, footer, f"M1 missing footer cmd '{cmd}' in {name}")
+
+
+
+    def test_v190_diegetic_action_options_and_toggle(self):
+        skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+        core = (ROOT / "references" / "01_engine_core_rules.md").read_text(encoding="utf-8")
+        ob = (ROOT / "references" / "00_welcome_onboarding.md").read_text(encoding="utf-8")
+        self.assertIn("默认1～4条戏内动作短句分行", skill)
+        self.assertIn("关选项", ob)
+        for tok in (
+            "戏内动作短句选项与纯净态开关",
+            "默认**开选项态**",
+            "新局第 1 轮末",
+            "第 2 轮起绝不复述",
+            "喊 `关选项`（停表）切**纯正文隐形落子**",
+            "关或开选项",
+        ):
+            self.assertIn(tok, core, f"Missing v1.9.0 core token: {tok}")
+
+    def test_v190_web_txt_options_toggle_and_clean_version(self):
+        import zipfile as _zf
+        web_zip = ROOT.parent.parent / "Novel-Live-DM_v1.9.0_Web_TXT.zip"
+        self.assertTrue(web_zip.exists(), f"Web TXT ZIP must exist: {web_zip}")
+        with _zf.ZipFile(web_zip, "r") as zf:
+            for name in sorted(zf.namelist()):
+                if not name.endswith(".txt"):
+                    continue
+                raw = zf.read(name)
+                content = raw.decode("utf-8")
+                self.assertLess(len(raw), 34500, f"{name} exceeded 34.5KB ceiling: {len(raw)}B")
+                self.assertNotIn("1.8.9", content, f"Stale 1.8.9 in {name}")
+                self.assertNotIn(".md", content, f"Dangling .md ref in {name}")
+                self.assertIn("戏内动作短句选项与纯净态开关", content, f"Missing UX-01 upgrade in {name}")
+                footer = content[content.find("# 网页直玩冷触发与零幻觉交付"):]
+                self.assertIn("关选项", footer, f"Missing 关选项 in footer of {name}")
+                self.assertIn("开选项", footer, f"Missing 开选项 in footer of {name}")
 
 
 if __name__ == "__main__":
