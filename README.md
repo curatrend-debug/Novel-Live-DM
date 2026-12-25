@@ -1,11 +1,11 @@
-# Novel-Live-DM · v1.9.1
+# Novel-Live-DM · v1.9.2
 
 [English](README_EN.md) | **中文**
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
-![Release: v1.9.1](https://img.shields.io/badge/Release-v1.9.1-brightgreen.svg)
+![Release: v1.9.2](https://img.shields.io/badge/Release-v1.9.2-brightgreen.svg)
 ![Agent Skills Spec](https://img.shields.io/badge/Agent%20Skills-agentskills.io-blueviolet.svg)
-![Tests: 62 Passing](https://img.shields.io/badge/Tests-62%20Passing-brightgreen.svg)
+![Tests: 64 Passing](https://img.shields.io/badge/Tests-64%20Passing-brightgreen.svg)
 ![Stars](https://img.shields.io/github/stars/curatrend-debug/Novel-Live-DM)
 
 **零后台、开箱即用的多语种互动小说 DM 与结局改写引擎。**
@@ -37,10 +37,10 @@
 - GitHub Pages 直读：`帮我读取这个链接里的小说互动规则开始玩：https://curatrend-debug.github.io/Novel-Live-DM/play.txt`
 
 ### 方式 2｜Agent Skills 客户端（Claude Code / Cursor / Codex / OpenCode / GitHub Copilot）
-前往 [Releases](https://github.com/curatrend-debug/Novel-Live-DM/releases/latest) 下载 **`Novel-Live-DM_v1.9.1.zip`**，解压后将 `novel-live-dm/` 放入你的 Skills 目录即可自动被 AI 检索与调用。
+前往 [Releases](https://github.com/curatrend-debug/Novel-Live-DM/releases/latest) 下载 **`Novel-Live-DM_v1.9.2.zip`**，解压后将 `novel-live-dm/` 放入你的 Skills 目录即可自动被 AI 检索与调用。
 
 ### 方式 3｜普通网页 / 手机端离线附件
-前往 [Releases](https://github.com/curatrend-debug/Novel-Live-DM/releases/latest) 下载 **`Novel-Live-DM_v1.9.1_Web_TXT.zip`**，按想玩的题材选 1 份 `.txt`（仅 27.0–33.1 KiB）发给 AI 即可开玩。
+前往 [Releases](https://github.com/curatrend-debug/Novel-Live-DM/releases/latest) 下载 **`Novel-Live-DM_v1.9.2_Web_TXT.zip`**，按想玩的题材选 1 份 `.txt`（仅 27.4–33.5 KiB）发给 AI 即可开玩。
 
 > 换版提醒：升级新版后请删除或停用旧版技能包 / 旧版 TXT，防止新旧规则冲突。
 
@@ -77,6 +77,7 @@
 - **调温与文风**：`加点糖`、`加点拉扯张力`、`虐一点`、`冷幽默`、`留白深一点`、`意识流一点`、`狠一点/换个说法`
 - **视角与查簿（严格停表）**：`看他视角`、`看她视角`、`看某某番外`、`查行囊`、`查线索`
 - **纪念、跨书收藏与导出**：`灵魂复盘`、`分享卡`、`蝴蝶效应卡`、`主角亲笔信`、`故人名册`、`请教故人`、`开启/关闭语言学习`、`导出成书`、`检查更新`
+- **长篇写书与防写崩（按需懒加载）**：喊 `帮我写小说 / 写长篇 / 拆大纲 / 防写崩` 自动关闭 DM 底栏与选项、切入纯净章纲与连载写作态（含因果脊椎句、单章不可逆位移、认知防火墙双档与写后四账静默自检），喊 `切回互动玩 / 开演` 随时恢复互动 DM 态
 
 ---
 
@@ -84,8 +85,8 @@
 
 - **Standard Compliance**: Follows the open `agentskills.io` `SKILL.md` specification with progressive lazy-loading (`SKILL.md` < 6 KB + 1-level-deep `references/` & `genres/`).
 - **Zero-Backend & Cross-Model**: Pure Markdown instructions + optional Python 3.10+ standard-library EPUB/TXT chapter extractor (`scripts/extract_chapter_context.py`). Zero external pip/npm dependencies, zero API keys, zero network requirement at runtime.
-- **Verified Quality Gate**: 62 automated static-rule, CLI, and anti-mutation regression tests (`python3 -B -m unittest discover -s tests -v`), strict byte budgets (`SKILL.md` 5.8 KB, standalone web TXTs 27.0–33.1 KiB, zero dangling `.md` refs, zero Emoji).
-- **Best Match Triggers**: Interactive fiction DM, ending rewrite, text RPG, character roleplay, BG/BL/GL romance storytelling, mystery/infinite-flow dungeon mastering, and bidirectional language learning via fiction.
+- **Verified Quality Gate**: 64 automated static-rule, CLI, and anti-mutation regression tests (`python3 -B -m unittest discover -s tests -v`), strict byte budgets (`SKILL.md` 5.7 KB, standalone web TXTs 27.4–33.5 KiB, zero dangling `.md` refs, zero Emoji).
+- **Best Match Triggers**: Interactive fiction DM, ending rewrite, text RPG, character roleplay, long-form novel authoring, chapter outlining, anti-plot-drift, BG/BL/GL romance storytelling, mystery/infinite-flow dungeon mastering, and bidirectional language learning via fiction.
 
 ---
 
